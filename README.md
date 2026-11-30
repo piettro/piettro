@@ -46,16 +46,17 @@ Economist turned quantitative researcher. I build and test systematic strategies
 
 | Project | Topic |
 |---|---|
-| [Market Regime Stress Testing Engine](https://github.com/piettro/market-regime-stress-testing) <!-- TODO --> | Stress testing and regime changes |
-| [Corporate Fixed-Income Analytics Engine](https://github.com/piettro/fixed-income-analytics) <!-- TODO --> | Bond pricing and analytics |
-| [Causal Discovery in Financial Markets](https://github.com/piettro/causal-discovery-markets) <!-- TODO --> | From correlation to causation on 27 years of data |
-| [Financial Time-Series Preprocessing Pipeline](https://github.com/piettro/financial-ml-preprocessing) <!-- TODO --> | High-frequency data into a stationary, labeled training set |
-| [Neural Networks for Financial Forecasting](https://github.com/piettro/neural-financial-forecasting) <!-- TODO --> | Deep learning forecasts for 23 S&P 500 stocks |
-| [Generative Synthetic Data for Crisis Prediction](https://github.com/piettro/synthetic-data-crisis-prediction) <!-- TODO --> | Can synthetic data improve crisis models? (PyTorch) |
-| [Explainable Credit Scoring under Asymmetric Costs](https://github.com/piettro/explainable-credit-scoring) <!-- TODO --> | Decisions on 45,000 loan applicants |
-| [Trustworthy Neural Credit Scoring](https://github.com/piettro/trustworthy-credit-nn) <!-- TODO --> | Fairness and uncertainty on 307,507 applications |
-| [Asia-Biased Fund of Funds](https://github.com/piettro/fund-of-funds-asia) <!-- TODO --> | Feature engineering and unsupervised learning on ~25,000 funds |
-| [Rossmann Sales Forecasting](https://github.com/piettro/rossmann-sales-forecasting) <!-- TODO --> | Neural networks with heterogeneous inputs (Keras) |
+| [Market Regime Stress Testing Engine](https://github.com/piettro/market-regime-stress-testing) | Stress testing and regime changes |
+| [Corporate Fixed-Income Analytics Engine](https://github.com/piettro/fixed-income-corporate-bonds) | Bond pricing and analytics |
+| [Causal Discovery in Financial Markets](https://github.com/piettro/causal-discovery-markets) | From correlation to causation on 27 years of data |
+| [Financial Time-Series Preprocessing Pipeline](https://github.com/piettro/financial-ml-preprocessing) | High-frequency data into a stationary, labeled training set |
+| [Neural Networks for Financial Forecasting](https://github.com/piettro/neural-financial-forecasting) | Deep learning forecasts for 23 S&P 500 stocks |
+| [Generative Synthetic Data for Crisis Prediction](https://github.com/piettro/synthetic-data-crisis-prediction) | Can synthetic data improve crisis models? (PyTorch) |
+| [Explainable Credit Scoring under Asymmetric Costs](https://github.com/piettro/explainable-credit-scoring) | Decisions on 45,000 loan applicants |
+| [Trustworthy Neural Credit Scoring](https://github.com/piettro/trustworthy-credit-nn) | Fairness and uncertainty on 307,507 applications |
+| [Rossmann Sales Forecasting](https://github.com/piettro/rossmann-sales-forecasting) | Neural networks with heterogeneous inputs (Keras) |
+| [FinLens: Multimodal Financial Research](https://github.com/piettro/finlens-multimodal-research) | Financial research with multimodal inputs and verified figures |
+| [SEC 10-K Research Agent](https://github.com/piettro/sec-10k-research-agent) | Research agent over 10-K annual reports |
 
 </details>
 
