@@ -32,12 +32,12 @@ Economist turned quantitative researcher. I build and test systematic strategies
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[High-Frequency Cross-Venue Arbitrage](https://github.com/piettro/hft-cross-venue-arbitrage-bme)** <!-- TODO: confirm repo name --> | Detects arbitrage across BME, CBOE, Turquoise and Aquis on Spanish equities and measures how the edge decays with latency. A €3,611 theoretical edge falls to €1,373 (38% retained) across 14 latency scenarios (0 µs to 100 ms). | Python · NumPy · pandas |
-| **[Quant Finance & Monte Carlo Toolkit](https://github.com/piettro/quant-montecarlo-toolkit)** <!-- TODO --> | Modular toolkit that unifies 5 market and macro data APIs into standardized time series, with a configurable Monte Carlo engine for portfolio risk/return and drawdown reporting. | Python · pandas · Docker |
-| **[Momentum Strategy Backtesting Engine](https://github.com/piettro/momentum-backtesting-sp500)** <!-- TODO --> | End-to-end research and backtest of a momentum strategy on the S&P 500 (2015 to present). | Python · NumPy · SciPy |
-| **[Portfolio Optimization Engine](https://github.com/piettro/portfolio-optimization-competition)** <!-- TODO --> | Constrained optimization built for a master's-level competition with 50 anonymized assets. | Python · SciPy · CVXPY |
-| **[Options Analytics: Pricing, Risk & Backtesting](https://github.com/piettro/options-analytics)** <!-- TODO --> | Turns exploratory derivatives coursework into a structured, testable package for pricing, risk and backtesting. | Python · QuantLib |
-| **[Deep Portfolios with Autoencoders](https://github.com/piettro/deep-portfolios-autoencoders)** <!-- TODO --> | Replicates the S&P 500 Equal Weight index (RSP) using a small subset of its ~500 constituents, with autoencoder-based selection. | Python · TensorFlow/Keras |
+| **[High-Frequency Cross-Venue Arbitrage](https://github.com/piettro/Master-MIAX-Tarea-Bloque2-Renta-Variable)** <!-- TODO: confirm repo name --> | Detects arbitrage across BME, CBOE, Turquoise and Aquis on Spanish equities and measures how the edge decays with latency. A €3,611 theoretical edge falls to €1,373 (38% retained) across 14 latency scenarios (0 µs to 100 ms). | Python · NumPy · pandas |
+| **[Quant Finance & Monte Carlo Toolkit](https://github.com/piettro/Master-MIAX-Tarea-Bloque1-Introduccion)** <!-- TODO --> | Modular toolkit that unifies 5 market and macro data APIs into standardized time series, with a configurable Monte Carlo engine for portfolio risk/return and drawdown reporting. | Python · pandas · Docker |
+| **[Momentum Strategy Backtesting Engine](https://github.com/piettro/Master-MIAX-Tarea-Bloque2-Diseno-Algoritmos-Backtesting)** <!-- TODO --> | End-to-end research and backtest of a momentum strategy on the S&P 500 (2015 to present). | Python · NumPy · SciPy |
+| **[Portfolio Optimization Engine](https://github.com/piettro/Master-MIAX-Tarea-Bloque2-Competicion-Carteras)** <!-- TODO --> | Constrained optimization built for a master's-level competition with 50 anonymized assets. | Python · SciPy · CVXPY |
+| **[Options Analytics: Pricing, Risk & Backtesting](https://github.com/piettro/Master-MIAX-Tarea-Bloque2-Derivativos)** <!-- TODO --> | Turns exploratory derivatives coursework into a structured, testable package for pricing, risk and backtesting. | Python · QuantLib |
+| **[Deep Portfolios with Autoencoders](https://github.com/piettro/Master-MIAX-Tarea-Bloque4-Autoencoders)** <!-- TODO --> | Replicates the S&P 500 Equal Weight index (RSP) using a small subset of its ~500 constituents, with autoencoder-based selection. | Python · TensorFlow/Keras |
 
 <details>
 <summary><b>More projects</b></summary>
